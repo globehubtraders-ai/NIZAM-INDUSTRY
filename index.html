@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIZAM INDUSTRY | KHUD BANA</title>
+<meta name="description" content="Luxury traditional tailoring brand in Deoband. Premium Kurta, Sherwani & Jacket Stitching. All India Delivery Available.">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    NIZAM <span>INDUSTRY</span>
+    <small>KHUD BANA</small>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Crafting Royal Elegance</h1>
+  <p>Luxury Traditional Tailoring | All India Delivery Available</p>
+  <a href="#booking" class="btn-gold">Book Appointment</a>
+</section>
+
+<section id="about">
+<h2>About Nizam Industry</h2>
+<p>Founded by <strong>Jahangir Alam</strong>, Nizam Industry represents a premium standard in traditional tailoring.</p>
+<p>Located at Darul Uloom Chowk, Deoband, we deliver bespoke craftsmanship across India.</p>
+</section>
+
+<section id="services">
+<h2>Luxury Tailoring Services</h2>
+
+<div class="service-card">
+<h3>Kurta Pajama Set</h3>
+<p>Hand Stitching: ₹1499</p>
+<p>Machine Stitching: ₹1299</p>
+</div>
+
+<div class="service-card">
+<h3>Single Kurta</h3>
+<p>Hand Stitching: ₹999</p>
+<p>Machine Stitching: ₹899</p>
+</div>
+
+<div class="service-card">
+<h3>Jacket Stitching</h3>
+<p>₹1199</p>
+</div>
+
+<div class="service-card">
+<h3>Sherwani Stitching</h3>
+<p>₹9999</p>
+</div>
+
+</section>
+
+<section id="booking">
+<h2>Advanced Order Booking</h2>
+
+<form id="orderForm">
+
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<button type="button" onclick="sendOTP()">Send OTP</button>
+<input type="text" id="otp" placeholder="Enter OTP">
+<button type="button" onclick="verifyOTP()">Verify OTP</button>
+
+<select required>
+<option value="">Select Service</option>
+<option>Kurta Pajama Set</option>
+<option>Single Kurta</option>
+<option>Jacket Stitching</option>
+<option>Sherwani Stitching</option>
+</select>
+
+<textarea placeholder="Measurement Details"></textarea>
+<input type="date">
+<textarea placeholder="Special Instructions"></textarea>
+
+<button type="submit" class="btn-gold">Submit Order</button>
+</form>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Darul Uloom Chowk, Deoband, Saharanpur, UP - 247554</p>
+<p>📞 9639121954</p>
+<p>✉ nizamindustrypvt.ltd@gmail.com</p>
+<p>Mon-Sat: 10AM - 10PM | Sunday Closed</p>
+</section>
+
+<a href="https://wa.me/919639121954" class="whatsapp-float">Chat</a>
+
+<script src="script.js"></script>
+</body>
+</html>
